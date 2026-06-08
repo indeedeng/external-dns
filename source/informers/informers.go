@@ -30,7 +30,7 @@ const (
 	// to complete initial sync. This is intentionally longer than the per-request
 	// timeout: a cache sync may require multiple sequential API calls
 	// (LIST + Watch handshake), so the total wait needs to exceed a single request duration.
-	defaultTimeout = 60
+	defaultTimeout = 180
 )
 
 type informerFactory interface {
